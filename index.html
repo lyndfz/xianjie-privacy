@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="仙界宠物园鸿蒙家庭版的隐私政策与联系邮箱。">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>仙界宠物园隐私政策</title>
+  <title>仙界宠物园隐私政策 · Sky Pet Garden · Offline Privacy Notice</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -30,54 +30,163 @@
     summary { color: #42349a; padding: 1rem 0; cursor: pointer; font-weight: 600; }
     details h3 { margin: 1.2rem 0 .45rem; font-size: 1.1rem; line-height: 1.45; }
     summary:focus-visible, a:focus-visible { outline: 2px solid #42349a; outline-offset: 3px; }
+    nav { display: flex; gap: .2rem; margin: 0 0 1rem; }
+    nav a { padding: .4rem .95rem; border-radius: .45rem; font-weight: 600; }
+    #en:not(:target) ~ nav a[lang="zh-CN"], #en:target ~ nav a[lang="en"] {
+      color: #fff; background: #42349a; text-decoration: none;
+    }
+    #en:not(:target) ~ article[lang="en"], #en:target ~ article[lang="zh-CN"] { display: none; }
+    #en { position: absolute; top: 0; }
+    h1, h2, h3 { overflow-wrap: anywhere; }
+    details + details { margin-top: 0; }
   </style>
 </head>
 <body>
-  <main>
-    <header>
-      <h1>仙界宠物园 · 离线隐私说明</h1>
-      <p>说明版本：2026-12-14-v3</p>
-      <p>适用应用：鸿蒙 横屏家庭版 V1.3.0（cn.classpet.garden.family）</p>
-    </header>
+  <main id="zh">
+    <span id="en"></span>
+    <nav aria-label="语言 / Language">
+      <a lang="zh-CN" href="#zh">简体中文</a>
+      <a lang="en" href="#en">English</a>
+    </nav>
 
-    <section aria-labelledby="contact">
-      <h2 id="contact">一、提供者与联系</h2>
-      <p>运营者：熠象构境（北京）科技有限公司</p>
-      <p>隐私事务联系方式：<a href="mailto:273916641@qq.com">273916641@qq.com</a></p>
-    </section>
+    <article lang="zh-CN">
+      <header>
+        <h1>仙界宠物园 · 离线隐私说明</h1>
+        <p>说明版本：2026-12-17-v4</p>
+        <p>适用应用：鸿蒙 横屏家庭版 V1.4.0（cn.classpet.garden.family）</p>
+      </header>
 
-    <section aria-labelledby="consent">
-      <h2 id="consent">二、家庭使用和首次选择</h2>
-      <p>本应用供家长与孩子在家共同使用。请由家长阅读本说明并作出选择。孩子无需注册账号。添加孩子时可只写昵称，请勿填写身份证号、住址、学校或其他与功能无关的信息。</p>
-      <p>首次使用或本说明版本更新时，应用先显示原生说明页。只有明确同意并成功保存选择后，才启动养宠页面和读取本机记录。不同意或在此页按返回键会退出，保留已有记录。同意记录保存在本机。</p>
-    </section>
+      <section aria-labelledby="contact">
+        <h2 id="contact">一、提供者与联系</h2>
+        <p>运营者：熠象构境（北京）科技有限公司</p>
+        <p>隐私事务联系方式：<a href="mailto:273916641@qq.com">273916641@qq.com</a></p>
+      </section>
 
-    <section aria-labelledby="local-data">
-      <h2 id="local-data">三、哪些内容在本机处理</h2>
-      <p>宠物园名称、孩子昵称、家庭任务及完成情况、宠物认养和喂养、成长、奖励、收藏与卡片寄语等保存在应用的本机私有空间，用于显示及恢复进度。过往版本留下的记录在覆盖安装后仍可保留在本机。</p>
-      <p>应用在本机保存是否已浏览首次图鉴及其版本，用于首次引导和重看图鉴。该记录不包含孩子资料，也不随进度备份导出。喜欢的仙宠编号、音效与动效偏好仅保存在本机。仙境来信记录宠物编号、收取日期和已完成的拼图难度，随家庭记录备份。未保存的卡面内容仅在本次打开的页面临时保留。本机记录还包括奇遇伙伴、云游册、星灯和卡面选项。奇遇乐园的练习和合奏仅在本次页面内保留，不录音，不随存档导出。100 段觅食故事随包提供，在本机播放。</p>
-      <p>电子成长卡可免费保存为图片。六寸珍藏卡可免费保存为 PDF、分享或打印。PDF 与最近最多 200 条生成记录保存在本机，记录包含所选孩子的昵称、宠物、时间和文件名。遇到损坏存档并启动救援时，应用会在本机私有空间保留最近一份损坏原文。</p>
-      <p>本应用离线运行，没有用户账号、广告、应用内支付或自动云同步，不主动调用网络服务，不自动读取位置、通讯录、相机或麦克风。</p>
-    </section>
+      <section aria-labelledby="consent">
+        <h2 id="consent">二、家庭使用和首次选择</h2>
+        <p>本应用供家长与孩子在家共同使用。请由家长阅读本说明并作出选择。孩子无需注册账号。添加孩子时可只写昵称，请勿填写身份证号、住址、学校或其他与功能无关的信息。</p>
+        <p>首次使用或本说明版本更新时，应用先显示原生说明页。只有明确同意并成功保存选择后，才启动养宠页面和读取本机记录。不同意或在此页按返回键会退出，保留已有记录。同意记录保存在本机。</p>
+      </section>
 
-    <section aria-labelledby="files">
-      <h2 id="files">四、备份、分享、打印与文件选择</h2>
-      <p>导入名单时，应用仅在本机解析家长选择的表格或文本，确认添加后保存所选昵称。主动导出的 JSON 备份包含宠物园进度、孩子信息、任务和奖励记录。备份不包含卡片 PDF 及生成记录，请单独保存需要的 PDF。恢复备份会先显示确认，再用所选备份替换本机进度。</p>
-      <p>主动选择保存位置、分享对象、打印服务，或选择名单表格、备份和图片时，系统文件应用、网盘、分享应用或打印服务可能处理或转发文件。请核对文件及接收方，并妥善保管孩子资料。</p>
-      <p>可选的六英寸实体卡代制服务为每张 19.9 元，运费另行确认。可按需复制运营者的邮箱或联系电话。应用不会自动发送孩子资料、附加卡片或发起付款。你主动提供的内容将由所选服务和接收方处理。</p>
-    </section>
+      <section aria-labelledby="local-data">
+        <h2 id="local-data">三、哪些内容在本机处理</h2>
+        <p>宠物园名称、孩子昵称、家庭任务及完成情况、宠物认养和喂养、成长、奖励、收藏与卡片寄语等保存在应用的本机私有空间，用于显示及恢复进度。过往版本留下的记录在覆盖安装后仍可保留在本机。</p>
+        <p>应用在本机保存是否已浏览首次图鉴及其版本，用于首次引导和重看图鉴。该记录不包含孩子资料，也不随进度备份导出。语言、喜欢的仙宠编号、音效与动效偏好仅保存在本机，不随进度备份导出。仙境来信记录宠物编号、收取日期和已完成的拼图难度，随家庭记录备份。未保存的卡面内容仅在本次打开的页面临时保留。本机记录还包括奇遇伙伴、云游册、星灯和卡面选项。奇遇乐园的练习和合奏仅在本次页面内保留，不录音，不随存档导出。100 段觅食故事随包提供，在本机播放。</p>
+        <p>电子成长卡可免费保存为图片。六寸珍藏卡可免费保存为 PDF、分享或打印。PDF 与最近最多 200 条生成记录保存在本机，记录包含所选孩子的昵称、宠物、时间和文件名。遇到损坏存档并启动救援时，应用会在本机私有空间保留最近一份损坏原文。</p>
+        <p>本应用离线运行，没有用户账号、广告、应用内支付或自动云同步，不主动调用网络服务，不自动读取位置、通讯录、相机或麦克风。</p>
+      </section>
 
-    <section aria-labelledby="rights">
-      <h2 id="rights">五、查阅、更正和删除</h2>
-      <p>你可查阅或更正本机记录，并在“设置与备份”导出或恢复备份。卸载应用或通过系统清除应用存储会清除本机保存的进度、卡片、引导及同意记录。已另存、分享或打印的内容需在对应位置另行处理。</p>
-      <p>有关资料更正、删除或其他隐私问题，可通过上方联系方式咨询。</p>
-    </section>
+      <section aria-labelledby="files">
+        <h2 id="files">四、备份、分享、打印与文件选择</h2>
+        <p>导入名单时，应用仅在本机解析家长选择的表格或文本，确认添加后保存所选昵称。主动导出的 JSON 备份包含宠物园进度、孩子信息、任务和奖励记录。备份不包含卡片 PDF 及生成记录，请单独保存需要的 PDF。恢复备份会先显示确认，再用所选备份替换本机进度。</p>
+        <p>主动选择保存位置、分享对象、打印服务，或选择名单表格、备份和图片时，系统文件应用、网盘、分享应用或打印服务可能处理或转发文件。请核对文件及接收方，并妥善保管孩子资料。</p>
+        <p>可选的六英寸实体卡代制服务为每张 19.9 元，运费另行确认。可按需复制运营者的邮箱或联系电话。应用不会自动发送孩子资料、附加卡片或发起付款。你主动提供的内容将由所选服务和接收方处理。</p>
+      </section>
 
-    <section aria-labelledby="changes">
-      <h2 id="changes">六、重新查看与版本变化</h2>
-      <p>同意后，可随时从“设置与备份”或“使用说明”打开本离线说明。如果后续新增联网、账号、广告、支付功能或新的资料用途，运营者将更新说明并按适用要求征求选择。</p>
-    </section>
+      <section aria-labelledby="rights">
+        <h2 id="rights">五、查阅、更正和删除</h2>
+        <p>你可查阅或更正本机记录，并在“设置与备份”导出或恢复备份。卸载应用或通过系统清除应用存储会清除本机保存的进度、卡片、引导及同意记录。已另存、分享或打印的内容需在对应位置另行处理。</p>
+        <p>有关资料更正、删除或其他隐私问题，可通过上方联系方式咨询。</p>
+      </section>
 
+      <section aria-labelledby="changes">
+        <h2 id="changes">六、重新查看与版本变化</h2>
+        <p>同意后，可随时从“设置与备份”或“使用说明”打开本离线说明。如果后续新增联网、账号、广告、支付功能或新的资料用途，运营者将更新说明并按适用要求征求选择。</p>
+      </section>
+    </article>
+
+    <article lang="en">
+      <header>
+        <h1>Sky Pet Garden · Offline Privacy Notice</h1>
+        <p>Notice version 2026-12-17-v4</p>
+        <p>HarmonyOS family edition 1.4.0 · cn.classpet.garden.family</p>
+      </header>
+
+      <section aria-labelledby="en-contact">
+        <h2 id="en-contact">1. Who runs the app</h2>
+        <p>Yixiang Goujing (Beijing) Technology Co., Ltd.</p>
+        <p lang="zh-CN">熠象构境（北京）科技有限公司</p>
+        <p>For privacy questions, email <a href="mailto:273916641@qq.com">273916641@qq.com</a>.</p>
+      </section>
+
+      <section aria-labelledby="en-consent">
+        <h2 id="en-consent">2. A choice for parents</h2>
+        <p>Sky Pet Garden is for parents and children to enjoy together at home. A parent should read this notice and decide whether to continue. Children do not need an account. A nickname is enough. Please leave out ID numbers, home addresses, school names and other unnecessary personal details.</p>
+        <p>The app shows this notice before first use and when the notice changes. It opens the garden and reads family records only after you agree and the app saves your choice on this device. If you decline or press Back here, the app closes and keeps existing records.</p>
+      </section>
+
+      <section aria-labelledby="en-local-data">
+        <h2 id="en-local-data">3. What stays on this device</h2>
+        <p>The app uses its private storage for garden names, children's nicknames, tasks and completion records, adoptions, meals, growth, rewards, collections and card messages. These let you see and resume your family's progress. Installing an update over an existing copy can preserve earlier records.</p>
+        <p>The app remembers which version of the introductory Pet Guide you have seen. This contains no child information and is excluded from progress backups. Your language, favorite pet IDs, sound and motion preferences also stay on the device and are excluded from backups. Letters store pet IDs, collection dates and completed puzzle levels with your family records. Unsaved card edits last only while the current page is open. The app also keeps surprise pets, Sky Album entries, star lanterns and card designs on the device. Wonder Park practice and duets last only for the current session. They are not recorded or included in backups. All 100 food stories are bundled with the app and play locally.</p>
+        <p>You can save growth cards as images and save, share or print individual 4 × 6 inch keepsakes as PDFs for free. The app keeps PDFs and up to 200 recent creation records locally. Each record includes the selected child's nickname, pet, time and file name. If you recover a damaged save, the app retains the latest damaged original in private storage.</p>
+        <p>The app works offline. It has no accounts, ads, in-app payments or automatic cloud sync. It does not initiate network requests or automatically access your location, contacts, camera or microphone.</p>
+      </section>
+
+      <section aria-labelledby="en-files">
+        <h2 id="en-files">4. Files, backups, sharing and printing</h2>
+        <p>The app reads only the spreadsheet or text file a parent selects for importing names. It processes the file on the device and saves selected nicknames after confirmation. An exported JSON backup contains garden progress, child details, tasks and rewards. It excludes PDFs and card history, so save any PDFs you want to keep separately. Restoring a backup replaces local progress after confirmation.</p>
+        <p>When you choose a destination, recipient, printer, list, backup or image, the system file manager, cloud drive, sharing app or print service may process or forward files. Check the file and the recipient before continuing. Keep your child's information safe.</p>
+        <p>Optional printed cards cost CNY 19.90 each. Shipping is quoted separately. You may copy the provider's email or phone number. The app never sends your child's information, attaches cards or starts a payment automatically. If you choose to send information, your chosen service and recipient will handle it.</p>
+      </section>
+
+      <section aria-labelledby="en-rights">
+        <h2 id="en-rights">5. Reviewing, correcting and deleting information</h2>
+        <p>You can review or correct local records and use Settings &amp; Backup to export or restore a backup. Uninstalling the app or clearing app storage deletes local progress, cards, introductory guide status and consent records. Files you have saved elsewhere, printed or shared must be handled separately. For help correcting or deleting information or for any other privacy question, use the contact details above.</p>
+      </section>
+
+      <section aria-labelledby="en-changes">
+        <h2 id="en-changes">6. Reading this notice again</h2>
+        <p>After you agree, you can open the notice in Settings &amp; Backup or the Family Guide. If the provider adds online services, accounts, ads, payments or new uses for personal information, the provider will update the notice and ask for your choice as required.</p>
+      </section>
+    </article>
+
+    <details id="v130">
+      <summary>查看鸿蒙 V1.3.0 隐私政策（2026-12-14）</summary>
+      <header>
+        <h2>仙界宠物园 · 离线隐私说明</h2>
+        <p>说明版本：2026-12-14-v3</p>
+        <p>适用应用：鸿蒙 横屏家庭版 V1.3.0（cn.classpet.garden.family）</p>
+      </header>
+
+      <section aria-labelledby="v130-contact">
+        <h3 id="v130-contact">一、提供者与联系</h3>
+        <p>运营者：熠象构境（北京）科技有限公司</p>
+        <p>隐私事务联系方式：<a href="mailto:273916641@qq.com">273916641@qq.com</a></p>
+      </section>
+
+      <section aria-labelledby="v130-consent">
+        <h3 id="v130-consent">二、家庭使用和首次选择</h3>
+        <p>本应用供家长与孩子在家共同使用。请由家长阅读本说明并作出选择。孩子无需注册账号。添加孩子时可只写昵称，请勿填写身份证号、住址、学校或其他与功能无关的信息。</p>
+        <p>首次使用或本说明版本更新时，应用先显示原生说明页。只有明确同意并成功保存选择后，才启动养宠页面和读取本机记录。不同意或在此页按返回键会退出，保留已有记录。同意记录保存在本机。</p>
+      </section>
+
+      <section aria-labelledby="v130-local-data">
+        <h3 id="v130-local-data">三、哪些内容在本机处理</h3>
+        <p>宠物园名称、孩子昵称、家庭任务及完成情况、宠物认养和喂养、成长、奖励、收藏与卡片寄语等保存在应用的本机私有空间，用于显示及恢复进度。过往版本留下的记录在覆盖安装后仍可保留在本机。</p>
+        <p>应用在本机保存是否已浏览首次图鉴及其版本，用于首次引导和重看图鉴。该记录不包含孩子资料，也不随进度备份导出。喜欢的仙宠编号、音效与动效偏好仅保存在本机。仙境来信记录宠物编号、收取日期和已完成的拼图难度，随家庭记录备份。未保存的卡面内容仅在本次打开的页面临时保留。本机记录还包括奇遇伙伴、云游册、星灯和卡面选项。奇遇乐园的练习和合奏仅在本次页面内保留，不录音，不随存档导出。100 段觅食故事随包提供，在本机播放。</p>
+        <p>电子成长卡可免费保存为图片。六寸珍藏卡可免费保存为 PDF、分享或打印。PDF 与最近最多 200 条生成记录保存在本机，记录包含所选孩子的昵称、宠物、时间和文件名。遇到损坏存档并启动救援时，应用会在本机私有空间保留最近一份损坏原文。</p>
+        <p>本应用离线运行，没有用户账号、广告、应用内支付或自动云同步，不主动调用网络服务，不自动读取位置、通讯录、相机或麦克风。</p>
+      </section>
+
+      <section aria-labelledby="v130-files">
+        <h3 id="v130-files">四、备份、分享、打印与文件选择</h3>
+        <p>导入名单时，应用仅在本机解析家长选择的表格或文本，确认添加后保存所选昵称。主动导出的 JSON 备份包含宠物园进度、孩子信息、任务和奖励记录。备份不包含卡片 PDF 及生成记录，请单独保存需要的 PDF。恢复备份会先显示确认，再用所选备份替换本机进度。</p>
+        <p>主动选择保存位置、分享对象、打印服务，或选择名单表格、备份和图片时，系统文件应用、网盘、分享应用或打印服务可能处理或转发文件。请核对文件及接收方，并妥善保管孩子资料。</p>
+        <p>可选的六英寸实体卡代制服务为每张 19.9 元，运费另行确认。可按需复制运营者的邮箱或联系电话。应用不会自动发送孩子资料、附加卡片或发起付款。你主动提供的内容将由所选服务和接收方处理。</p>
+      </section>
+
+      <section aria-labelledby="v130-rights">
+        <h3 id="v130-rights">五、查阅、更正和删除</h3>
+        <p>你可查阅或更正本机记录，并在“设置与备份”导出或恢复备份。卸载应用或通过系统清除应用存储会清除本机保存的进度、卡片、引导及同意记录。已另存、分享或打印的内容需在对应位置另行处理。</p>
+        <p>有关资料更正、删除或其他隐私问题，可通过上方联系方式咨询。</p>
+      </section>
+
+      <section aria-labelledby="v130-changes">
+        <h3 id="v130-changes">六、重新查看与版本变化</h3>
+        <p>同意后，可随时从“设置与备份”或“使用说明”打开本离线说明。如果后续新增联网、账号、广告、支付功能或新的资料用途，运营者将更新说明并按适用要求征求选择。</p>
+      </section>
+    </details>
     <details id="v115">
       <summary>查看鸿蒙 V1.1.5 隐私政策（2026-12-01）</summary>
       <header>
